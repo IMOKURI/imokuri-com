@@ -25,7 +25,7 @@ Docker Composeでデプロイする場合、ローカルマシンやVPSなどで
 
 この考えを念頭にTerraformのコードを作成しました。
 
-[![IMOKURI/dify-on-google-cloud - GitHub](https://gh-card.dev/repos/IMOKURI/dify-on-google-cloud.svg)](https://github.com/IMOKURI/dify-on-google-cloud)
+[IMOKURI/dify-on-google-cloud - GitHub](https://github.com/IMOKURI/dify-on-google-cloud)
 
 ## Components
 
